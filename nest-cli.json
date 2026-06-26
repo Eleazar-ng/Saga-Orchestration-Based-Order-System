@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/saga-orchestration-ecosystem/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/saga-orchestration-ecosystem/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/saga-orchestration-ecosystem",
+  "projects": {
+    "common": {
+      "type": "library",
+      "root": "libs/common",
+      "entryFile": "index",
+      "sourceRoot": "libs/common/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/common/tsconfig.lib.json"
+      }
+    },
+    "inventory-service": {
+      "type": "application",
+      "root": "apps/inventory-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/inventory-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/inventory-service/tsconfig.app.json"
+      }
+    },
+    "order-service": {
+      "type": "application",
+      "root": "apps/order-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/order-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/order-service/tsconfig.app.json"
+      }
+    },
+    "saga-orchestration-ecosystem": {
+      "type": "application",
+      "root": "apps/saga-orchestration-ecosystem",
+      "entryFile": "main",
+      "sourceRoot": "apps/saga-orchestration-ecosystem/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/saga-orchestration-ecosystem/tsconfig.app.json"
+      }
+    }
+  }
+}
