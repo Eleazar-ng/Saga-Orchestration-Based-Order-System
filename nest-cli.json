@@ -5,7 +5,8 @@
   "compilerOptions": {
     "deleteOutDir": true,
     "webpack": true,
-    "tsConfigPath": "apps/saga-orchestration-ecosystem/tsconfig.app.json"
+    "tsConfigPath": "apps/saga-orchestration-ecosystem/tsconfig.app.json",
+    "webpackConfigPath": "webpack.config.cjs"
   },
   "monorepo": true,
   "root": "apps/saga-orchestration-ecosystem",
