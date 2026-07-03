@@ -27,6 +27,23 @@ model Order {
   id        String   @id @default(uuid())
   customerId String
   status       OrderStatus  @default(PENDING)
+  amount       Float
+  failureReason String?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  items        OrderItem[]
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id        String @id @default(uuid())
+  orderId   String
+  productId String
+  quantity  Int
+
+  order     Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+
+  @@map("order_items")
 }

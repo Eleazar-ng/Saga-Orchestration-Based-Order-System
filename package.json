@@ -18,7 +18,8 @@
     "test:cov": "jest --coverage",
     "test:debug": "node --inspect-brk -r tsconfig-paths/register -r ts-node/register node_modules/.bin/jest --runInBand",
     "test:e2e": "jest --config ./apps/saga-orchestration-ecosystem/test/jest-e2e.json",
-    "prisma:order:generate": "npx prisma generate --schema=apps/order-service/prisma/schema.prisma"
+    "prisma:order:generate": "npx prisma generate --schema=apps/order-service/prisma/schema.prisma",
+    "prisma:order:migrate": "npx prisma migrate dev --name init --config apps/order-service/prisma.config.ts"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.1",
