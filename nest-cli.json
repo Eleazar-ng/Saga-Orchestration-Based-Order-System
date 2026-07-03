@@ -35,7 +35,10 @@
       "entryFile": "main",
       "sourceRoot": "apps/order-service/src",
       "compilerOptions": {
-        "tsConfigPath": "apps/order-service/tsconfig.app.json"
+        "webpack": true,
+        "tsConfigPath": "apps/order-service/tsconfig.app.json",
+        "assets": ["temporal/workflows/**/*"],
+        "watchAssets": true
       }
     },
     "saga-orchestration-ecosystem": {
@@ -45,6 +48,15 @@
       "sourceRoot": "apps/saga-orchestration-ecosystem/src",
       "compilerOptions": {
         "tsConfigPath": "apps/saga-orchestration-ecosystem/tsconfig.app.json"
+      }
+    },
+    "temporal": {
+      "type": "library",
+      "root": "libs/temporal",
+      "entryFile": "index",
+      "sourceRoot": "libs/temporal/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/temporal/tsconfig.lib.json"
       }
     }
   }
