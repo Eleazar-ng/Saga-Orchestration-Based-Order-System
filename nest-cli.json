@@ -29,6 +29,15 @@
         "tsConfigPath": "apps/inventory-service/tsconfig.app.json"
       }
     },
+    "notification-service": {
+      "type": "application",
+      "root": "apps/notification-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/notification-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/notification-service/tsconfig.app.json"
+      }
+    },
     "order-service": {
       "type": "application",
       "root": "apps/order-service",
@@ -37,7 +46,9 @@
       "compilerOptions": {
         "webpack": true,
         "tsConfigPath": "apps/order-service/tsconfig.app.json",
-        "assets": ["temporal/workflows/**/*"],
+        "assets": [
+          "temporal/workflows/**/*"
+        ],
         "watchAssets": true
       }
     },
